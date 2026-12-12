@@ -27,7 +27,7 @@
 
   <section id="ko">
     <h2>한국어</h2>
-    <p>필라멘트 잔량(이하 "앱")에는 계정이 없고, 저장한 스풀은 기기 밖으로 나가지 않습니다. 앱을 고치는 데 필요한 사용 통계와 오류 기록만 받으며 설정에서 끌 수 있습니다.</p>
+    <p>필라멘트 잔량(이하 "앱")에는 계정이 없고, 저장한 스풀은 기기 밖으로 나가지 않습니다. 앱을 고치는 데 필요한 사용 통계와 비정상 종료 기록만 받으며 설정에서 끌 수 있습니다.</p>
 
     <h3>앱이 다루는 정보</h3>
     <ul>
@@ -37,14 +37,14 @@
       <li>앱을 지우면 기기에 저장된 내용도 함께 지워집니다. 내보낸 백업 파일은 그대로 남습니다.</li>
     </ul>
 
-    <h3>사용 통계와 오류 기록</h3>
+    <h3>사용 통계와 비정상 종료 기록</h3>
     <p>앱을 고치려고 Google의 Firebase(Analytics, Crashlytics)로 아래 정보를 보냅니다. 이름이나 Apple 계정과 연결하지 않으며, 다른 앱이나 웹사이트에서 사용자를 추적하는 데 쓰지 않습니다.</p>
     <ul>
       <li>이용 기록: 앱 실행, 안내를 끝냈는지, 스풀을 더하거나 쓴 일, 저장한 스풀의 개수, 결과와 구매 화면을 연 일, 구매했는지. App Store 결제의 상품 이름과 가격이 함께 기록될 수 있습니다.</li>
-      <li>오류 기록: 앱이 꺼진 원인, 그때의 앱 상태, 직전의 이용 기록.</li>
+      <li>비정상 종료 기록: 앱이 꺼진 원인, 그때의 앱 상태, 직전의 이용 기록.</li>
       <li>기기 정보: 기종, iOS와 앱 버전, 언어, IP 주소로 어림한 대략의 지역, 앱을 설치할 때 무작위로 만드는 식별자. 광고 식별자는 쓰지 않습니다.</li>
     </ul>
-    <p>이용 기록은 2개월, 식별자와 이어진 데이터는 마지막 이용 뒤 최대 14개월, 오류 기록은 90일 동안 보관됩니다. Google은 미국 등 다른 나라의 서버에서 처리하며, 자사 제품과 서비스를 개선하는 데에도 쓸 수 있습니다(<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>). 앱의 설정에서 "사용 통계와 오류 기록 보내기"를 끄면 더 보내지 않습니다.</p>
+    <p>이용 기록은 2개월, 식별자와 이어진 데이터는 마지막 이용 뒤 최대 14개월, 비정상 종료 기록은 90일 동안 보관됩니다. Google은 미국 등 다른 나라의 서버에서 처리하며, 자사 제품과 서비스를 개선하는 데에도 쓸 수 있습니다(<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>). 앱의 설정에서 "사용 통계와 비정상 종료 기록 보내기"를 끄면 더 보내지 않습니다.</p>
 
     <h3>결제</h3>
     <p>평생 이용권 결제는 Apple의 App Store가 처리합니다. 개발자는 결제 수단이나 Apple 계정 정보를 받지 않습니다. 개발자는 Apple이 제공하는 다운로드 수와 판매 수 같은 집계 통계를 볼 수 있으며, 여기에는 개인을 식별할 수 있는 정보가 없습니다.</p>
@@ -95,7 +95,7 @@
 
   <section id="ja" lang="ja">
     <h2>日本語</h2>
-    <p>フィラ足りる？（以下「アプリ」）にはアカウントがなく、保存したスプールが端末の外に出ることはありません。アプリの改善に必要な利用状況とエラー情報だけを受け取り、設定でオフにできます。</p>
+    <p>フィラ足りる？（以下「アプリ」）にはアカウントがなく、保存したスプールが端末の外に出ることはありません。アプリの改善に必要な利用状況とクラッシュ情報だけを受け取り、設定でオフにできます。</p>
 
     <h3>アプリが扱う情報</h3>
     <ul>
@@ -105,14 +105,14 @@
       <li>アプリを削除すると、端末に保存された内容も消えます。書き出したバックアップのファイルは残ります。</li>
     </ul>
 
-    <h3>利用状況とエラー情報</h3>
+    <h3>利用状況とクラッシュ情報</h3>
     <p>アプリの改善のため、GoogleのFirebase（Analytics、Crashlytics）に次の情報を送信します。お名前やApple Accountとは結び付けず、ほかのアプリやウェブサイトでの追跡には使いません。</p>
     <ul>
       <li>利用状況：アプリの起動、案内を終えたか、スプールを追加または使ったこと、保存したスプールの数、結果や購入画面を開いたこと、購入したか。App Storeでの購入の商品名と価格が記録されることがあります。</li>
-      <li>エラー情報：アプリが終了した原因、そのときのアプリの状態、直前の利用状況。</li>
+      <li>クラッシュ情報：アプリが終了した原因、そのときのアプリの状態、直前の利用状況。</li>
       <li>端末の情報：機種、iOSとアプリのバージョン、言語、IPアドレスから推定したおおまかな地域、インストール時に無作為に作られる識別子。広告識別子は使いません。</li>
     </ul>
-    <p>利用状況は2か月、識別子に結び付いたデータは最後の利用から最長14か月、エラー情報は90日間保存されます。Googleは米国などの国外のサーバーで処理し、自社の製品やサービスの改善にも使うことがあります（<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>）。アプリの設定で「利用状況とエラー情報を送信」をオフにすると、送信を止められます。</p>
+    <p>利用状況は2か月、識別子に結び付いたデータは最後の利用から最長14か月、クラッシュ情報は90日間保存されます。Googleは米国などの国外のサーバーで処理し、自社の製品やサービスの改善にも使うことがあります（<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>）。アプリの設定で「利用状況とクラッシュ情報を送信」をオフにすると、送信を止められます。</p>
 
     <h3>お支払い</h3>
     <p>買い切り版の購入は、AppleのApp Storeが処理します。開発者が支払い方法やApple Accountの情報を受け取ることはありません。開発者は、ダウンロード数や販売数など、Appleが提供する集計値を見ることができます。個人を特定できる情報は含まれません。</p>
@@ -129,7 +129,7 @@
 
   <section id="es" lang="es">
     <h2>Español</h2>
-    <p>Mis bobinas ("la app") no tiene cuentas y las bobinas que guardas nunca salen de tu dispositivo. Solo recibe los datos de uso y errores necesarios para mejorar la app, y puedes desactivarlos en los ajustes.</p>
+    <p>Mis bobinas ("la app") no tiene cuentas y las bobinas que guardas nunca salen de tu dispositivo. Solo recibe los datos de uso y fallos necesarios para mejorar la app, y puedes desactivarlos en los ajustes.</p>
 
     <h3>Información que maneja la app</h3>
     <ul>
@@ -139,14 +139,14 @@
       <li>Al eliminar la app se borra lo que guardó en el dispositivo. Los archivos de copia que hayas exportado se conservan.</li>
     </ul>
 
-    <h3>Datos de uso y errores</h3>
+    <h3>Datos de uso y fallos</h3>
     <p>Para mejorar la app, se envía la siguiente información a Firebase de Google (Analytics y Crashlytics). No se vincula con tu nombre ni con tu cuenta de Apple, ni se usa para rastrearte en otras apps o sitios web.</p>
     <ul>
       <li>Uso: abrir la app, terminar la introducción, añadir o usar una bobina, cuántas bobinas tienes guardadas, abrir los resultados y la pantalla de compra, y si compraste. Puede registrarse el nombre y el precio del producto comprado en la App Store.</li>
       <li>Errores: por qué se cerró la app, su estado en ese momento y el uso inmediatamente anterior.</li>
       <li>Dispositivo: modelo, versión de iOS y de la app, idioma, región aproximada estimada por la dirección IP y un identificador creado al azar al instalar la app. No se usa el identificador de publicidad.</li>
     </ul>
-    <p>Los datos de uso se conservan 2 meses, los datos asociados al identificador hasta 14 meses después del último uso y los informes de errores 90 días. Google los procesa en servidores de Estados Unidos y otros países, y también puede usarlos para mejorar sus productos y servicios (<a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>). Para dejar de enviarlos, desactiva "Enviar datos de uso y errores" en los ajustes de la app.</p>
+    <p>Los datos de uso se conservan 2 meses, los datos asociados al identificador hasta 14 meses después del último uso y los informes de fallos 90 días. Google los procesa en servidores de Estados Unidos y otros países, y también puede usarlos para mejorar sus productos y servicios (<a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>). Para dejar de enviarlos, desactiva "Enviar datos de uso y fallos" en los ajustes de la app.</p>
 
     <h3>Compras</h3>
     <p>El acceso de por vida se compra en la App Store de Apple. El desarrollador no recibe tus datos de pago ni los de tu cuenta de Apple. Puede ver estadísticas agregadas que ofrece Apple, como el número de descargas y ventas, que no te identifican.</p>
